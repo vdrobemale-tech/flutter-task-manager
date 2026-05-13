@@ -1,15 +1,47 @@
-# Task Manager App
+Task Manager App
 
-A Flutter Task Manager app with Firebase Auth, Firestore, and REST API.
+A Flutter Task Manager App built using Flutter, Firebase Authentication, Cloud Firestore, and REST API.
 
-## Setup Steps
-1. Clone the repo
-2. Run `flutter pub get`
-3. Add your `google-services.json` to `android/app/`
-4. Run `flutter run`
+Features
 
-## Features
-- User Authentication (Login/Signup/Logout)
-- Add, Edit, Delete, Complete Tasks
-- Motivational Quote from API
-- Clean UI with form validation
+User Login & Signup
+
+Add/Edit/Delete Tasks
+
+Mark Tasks as Completed
+
+Firebase Authentication
+
+Firestore Database
+
+Motivational Quote API
+
+Clean UI
+
+
+Technologies Used
+
+Flutter
+
+Dart
+
+Firebase Auth
+
+Cloud Firestore
+
+REST API
+
+
+Folder Structure
+
+lib/
+├── screens/
+├── services/
+├── models/
+├── widgets/
+└── main.dart
+
+Setup Steps
+
+1. Clone Repository
+git clone https://github.com/vdrobemale-tech/flutter-task-manager.git 
